@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shinchan - Homepage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#game">Game</a>
+        <a href="#characters">Characters</a>
+        <a href="#favorite">Favorite</a>
+    </nav>
+
+    <header>
+        <img src="assets/shin-chan-banner.jpg" alt="Banner" style="width:100%; max-width:1000px; border-radius:15px;">
+    </header>
+
+    <main>
+        <section id="game">
+            <h1>Shinchan: Shiro and the Coal Town</h1>
+            <p>(Available on: Nintendo Switch and Windows PC)</p>
+            <video controls>
+                <source src="assets/shinchan-and-the-coal-town.mp4" type="video/mp4">
+            </video>
+        </section>
+
+        <section id="characters">
+            <h2>The Characters</h2>
+            <div class="character-grid">
+                <div class="char-card">
+                    <img src="assets/character-shinchan.png" alt="Shinchan">
+                    <h3>Shinchan</h3>
+                    <p>Mischievous protagonist</p>
+                </div>
+                <div class="char-card">
+                    <img src="assets/character-misae.webp" alt="Misae">
+                    <h3>Misae Nohara</h3>
+                    <p>The hardworking Mom</p>
+                </div>
+                <div class="char-card">
+                    <img src="assets/character-hiroshi.webp" alt="Hiroshi">
+                    <h3>Hiroshi Nohara</h3>
+                    <p>The loving Dad</p>
+                </div>
+                <div class="char-card">
+                    <img src="assets/character-shiro.png" alt="Shiro">
+                    <h3>Shiro</h3>
+                    <p>The smartest dog</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="favorite">
+            <h2>Who's your favorite?</h2>
+            <form>
+                <label>Your Name:</label>
+                <input type="text" name="name" placeholder="Enter your name">
+                
+                <label>Choose Character:</label>
+                <select name="char">
+                    <option value="shin">Shinchan</option>
+                    <option value="misae">Misae</option>
+                    <option value="hiroshi">Hiroshi</option>
+                </select>
+
+                <label>Your Email:</label>
+                <input type="email" name="email">
+
+                <input type="submit" value="Send Vote">
+            </form>
+        </section>
+    </main>
+
+    <footer style="text-align: center; padding: 20px; background: #eee;">
+        <p>&copy; 2026 Shinchan Lovers | Group: [你的小组名]</p>
+    </footer>
+
+</body>
+</html>
